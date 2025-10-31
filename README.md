@@ -16,7 +16,7 @@ Nova Inline Relationship allows you to manage (add/edit/update/delete/reorder) a
 
 ## Requirements
 
-This package requires Laravel Nova 4.0.
+This package requires Laravel Nova 5.0.
 
 ## Installation
 
